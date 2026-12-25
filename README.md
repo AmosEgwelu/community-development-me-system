@@ -74,3 +74,28 @@ Purpose of the Project
 The purpose is to demonstrate practical Monitoring and Evaluation competencies relevant to NGOs, development organisations, health programmes and other organisations that rely on programme data for decision-making.
 
 Note: This is a simulated portfolio project, not a representation of actual employment or work performed for Community Impact Uganda or any other organisation.
+
+
+## Excel Analysis and Dashboard
+
+The project includes Excel-based programme performance analysis, KPI monitoring and data visualisation.
+
+### 1. Excel Dashboard Overview
+
+![Excel Dashboard](03_Excel_Analysis/All%20Screenshots%20.png)
+
+### 2. Attendance Analysis
+
+![Attendance Analysis](03_Excel_Analysis/Attendance%20analysis%20by%20program.png)
+
+### 3. Activity Completion Analysis
+
+![Activity Completion](03_Excel_Analysis/Activity%20completion%20stators%20by%20program.png)
+
+### 4. Beneficiary Distribution by District
+
+![Beneficiary Distribution](03_Excel_Analysis/Beneficiary%20Distribution%20By%20District.png)
+
+### 5. Indicator Performance Analysis
+
+![Indicator Performance](03_Excel_Analysis/Indicator%20performance%20by%20program.png)
